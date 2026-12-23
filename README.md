@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  SDE 1 at Uniqus Consultech · Mumbai · Claude Certified Architect (Foundations)
+  SDE at Uniqus Consultech · Mumbai · Claude Certified Architect (Foundations)
 </p>
 
 <p align="center">
